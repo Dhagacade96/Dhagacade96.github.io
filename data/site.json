@@ -198,6 +198,23 @@
       "published_on": "",
       "sort": 5,
       "created_at": "2026-12-04 18:43:45"
+    },
+    {
+      "id": 7,
+      "title": "PSU Academic Year in Review",
+      "description": "A look back at the key moments and achievements of the past academic year at Puntland State University.",
+      "video_url": "https://www.facebook.com/ExplorePSU/videos/4695272480691277/",
+      "platform": "facebook",
+      "page_id": 2,
+      "category_id": 2,
+      "thumbnail": "uploads/mxa252y1-562ffb9715a8.jpg",
+      "featured": 1,
+      "published": 1,
+      "published_on": "",
+      "sort": 0,
+      "is_sample": 0,
+      "created_at": "2026-12-05 06:54:51",
+      "updated_at": "2026-12-05 06:54:51"
     }
   ]
 }
