@@ -1,0 +1,203 @@
+{
+  "version": 1,
+  "settings": {
+    "name": "Mohamed Yasiin Dhagacade",
+    "titles": [
+      "Videographer",
+      "Video Editor",
+      "Documentary Filmmaker",
+      "Video Production Specialist"
+    ],
+    "tagline": "I tell real stories through the lens — documentaries, university media and productions for the screens people watch every day.",
+    "bio": "I am a videographer, video editor and documentary filmmaker based in Puntland, Somalia. I produce documentaries, interviews, event coverage and educational content, including official productions for Puntland State University.\n\nFrom planning and filming to editing, colour and sound, I handle the full production process and shape every piece for the platform where it will be watched — Facebook, TikTok and beyond.",
+    "services": [
+      "Documentary production",
+      "Video editing & colour grading",
+      "Interviews & talking-head production",
+      "Event & ceremony coverage",
+      "University & institutional media",
+      "Short-form social media content"
+    ],
+    "location": "Garowe, Puntland, Somalia",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "site_url": "",
+    "portrait": "img/portrait.jpg",
+    "socials": {
+      "facebook": "",
+      "tiktok": "",
+      "instagram": "",
+      "youtube": "",
+      "linkedin": ""
+    }
+  },
+  "categories": [
+    {
+      "id": 1,
+      "slug": "documentaries",
+      "name": "Documentaries",
+      "description": "Long-form stories about people, places and issues.",
+      "sort": 0
+    },
+    {
+      "id": 2,
+      "slug": "university-productions",
+      "name": "University Productions",
+      "description": "Official media produced for Puntland State University.",
+      "sort": 1
+    },
+    {
+      "id": 3,
+      "slug": "interviews",
+      "name": "Interviews",
+      "description": "Conversations with leaders, students, experts and community voices.",
+      "sort": 2
+    },
+    {
+      "id": 4,
+      "slug": "events-coverage",
+      "name": "Events Coverage",
+      "description": "Graduations, conferences, ceremonies and campus events.",
+      "sort": 3
+    },
+    {
+      "id": 5,
+      "slug": "educational-videos",
+      "name": "Educational Videos",
+      "description": "Explainers and learning content.",
+      "sort": 4
+    },
+    {
+      "id": 6,
+      "slug": "social-media-productions",
+      "name": "Social Media Productions",
+      "description": "Short-form content made for TikTok and Facebook.",
+      "sort": 5
+    }
+  ],
+  "pages": [
+    {
+      "id": 1,
+      "name": "Mohamed Yasiin Dhagacade",
+      "platform": "facebook",
+      "url": "",
+      "owner_type": "personal",
+      "sort": 0
+    },
+    {
+      "id": 2,
+      "name": "Puntland State University (PSU)",
+      "platform": "facebook",
+      "url": "",
+      "owner_type": "official",
+      "sort": 1
+    },
+    {
+      "id": 3,
+      "name": "Mohamed Yasiin (TikTok)",
+      "platform": "tiktok",
+      "url": "",
+      "owner_type": "personal",
+      "sort": 2
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Sample documentary — replace me",
+      "description": "A long-form documentary. Open the admin dashboard to replace this with your real project and link.",
+      "video_url": "https://www.facebook.com/",
+      "platform": "facebook",
+      "page_id": 1,
+      "category_id": 1,
+      "thumbnail": "",
+      "featured": 1,
+      "published": 1,
+      "is_sample": 1,
+      "published_on": "",
+      "sort": 0,
+      "created_at": "2026-12-04 18:43:45"
+    },
+    {
+      "id": 2,
+      "title": "Sample PSU graduation coverage",
+      "description": "Event coverage published on the official university page.",
+      "video_url": "https://www.facebook.com/",
+      "platform": "facebook",
+      "page_id": 2,
+      "category_id": 4,
+      "thumbnail": "",
+      "featured": 1,
+      "published": 1,
+      "is_sample": 1,
+      "published_on": "",
+      "sort": 1,
+      "created_at": "2026-12-04 18:43:45"
+    },
+    {
+      "id": 3,
+      "title": "Sample interview",
+      "description": "An interview production. Replace with your own.",
+      "video_url": "https://www.facebook.com/",
+      "platform": "facebook",
+      "page_id": 2,
+      "category_id": 3,
+      "thumbnail": "",
+      "featured": 0,
+      "published": 1,
+      "is_sample": 1,
+      "published_on": "",
+      "sort": 2,
+      "created_at": "2026-12-04 18:43:45"
+    },
+    {
+      "id": 4,
+      "title": "Sample TikTok short",
+      "description": "A short-form vertical video made for TikTok.",
+      "video_url": "https://www.tiktok.com/",
+      "platform": "tiktok",
+      "page_id": 3,
+      "category_id": 6,
+      "thumbnail": "",
+      "featured": 1,
+      "published": 1,
+      "is_sample": 1,
+      "published_on": "",
+      "sort": 3,
+      "created_at": "2026-12-04 18:43:45"
+    },
+    {
+      "id": 5,
+      "title": "Sample university promo",
+      "description": "An official university production.",
+      "video_url": "https://www.facebook.com/",
+      "platform": "facebook",
+      "page_id": 2,
+      "category_id": 2,
+      "thumbnail": "",
+      "featured": 0,
+      "published": 1,
+      "is_sample": 1,
+      "published_on": "",
+      "sort": 4,
+      "created_at": "2026-12-04 18:43:45"
+    },
+    {
+      "id": 6,
+      "title": "Sample explainer",
+      "description": "An educational video.",
+      "video_url": "https://www.tiktok.com/",
+      "platform": "tiktok",
+      "page_id": 3,
+      "category_id": 5,
+      "thumbnail": "",
+      "featured": 0,
+      "published": 1,
+      "is_sample": 1,
+      "published_on": "",
+      "sort": 5,
+      "created_at": "2026-12-04 18:43:45"
+    }
+  ]
+}

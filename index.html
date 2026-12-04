@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mohamed Yasiin Dhagacade — Videographer · Video Editor · Documentary Filmmaker</title>
+  <meta name="description" content="Video portfolio of Mohamed Yasiin Dhagacade — documentaries, university productions, interviews and events.">
+  <meta name="theme-color" content="#05070d">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Mohamed Yasiin Dhagacade — Videographer · Video Editor · Documentary Filmmaker">
+  <meta property="og:description" content="Video portfolio of Mohamed Yasiin Dhagacade — documentaries, university productions, interviews and events.">
+  <meta property="og:image" content="img/portrait.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="#top" aria-label="Home">
+      <span class="brand-mark">MYD</span>
+      <span class="brand-name" data-bind="name">Mohamed Yasiin Dhagacade</span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main">
+      <a href="#featured">Featured</a>
+      <a href="#work">Work</a>
+      <a href="#channels">Channels</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="qrOpen" aria-label="Show QR code" title="QR code"><span data-icon="qr"></span></button>
+      <button class="icon-btn nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false"><span data-icon="menu"></span></button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-inner wrap">
+        <div class="hero-copy">
+          <p class="eyebrow reveal"><span class="rec"></span> REC <span class="timecode" id="timecode">00:00:00:00</span></p>
+          <h1 class="hero-name reveal" id="heroName">
+            <span class="line">Mohamed Yasiin</span>
+            <span class="line outline">Dhagacade</span>
+          </h1>
+          <p class="hero-role reveal"><span class="role-rotator" id="roleRotator">Videographer</span></p>
+          <p class="hero-tagline reveal" data-bind="tagline"></p>
+          <div class="hero-cta reveal">
+            <a class="btn btn-primary" href="#work"><span data-icon="play"></span> View my work</a>
+            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+          </div>
+          <dl class="hero-stats reveal" id="heroStats"></dl>
+        </div>
+
+        <figure class="viewfinder reveal">
+          <div class="vf-frame">
+            <img id="portrait" src="img/portrait.jpg" alt="Portrait of Mohamed Yasiin Dhagacade" width="1000" height="1063" fetchpriority="high">
+            <span class="vf-corner tl"></span><span class="vf-corner tr"></span><span class="vf-corner bl"></span><span class="vf-corner br"></span>
+            <div class="vf-hud top"><span><i class="rec"></i> REC</span><span>4K · 25P</span></div>
+            <div class="vf-hud bottom"><span>ISO 400</span><span>1/50</span><span>f/2.8</span><span class="vf-batt"><i></i></span></div>
+            <span class="vf-focus" aria-hidden="true"></span>
+          </div>
+          <figcaption class="vf-caption" id="titleList"></figcaption>
+        </figure>
+      </div>
+      <a class="scroll-cue" href="#featured" aria-label="Scroll to work"><span></span></a>
+    </section>
+
+    <!-- FEATURED -->
+    <section class="section" id="featured" hidden>
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">Scene 01 — Featured Projects</p>
+          <h2>Work I'm proud of</h2>
+        </header>
+        <div class="spotlight" id="spotlight"></div>
+        <div class="featured-rail" id="featuredRail"></div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section section-alt" id="work">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">Scene 02 — Portfolio</p>
+          <h2>Selected work</h2>
+          <p class="section-sub">Documentaries, university productions, interviews and more — published on my own pages and on the official pages I produce for. Every video opens on its original platform.</p>
+        </header>
+
+        <div class="filters">
+          <div class="chips" id="categoryChips" role="tablist" aria-label="Categories"></div>
+          <div class="filter-row">
+            <div class="segmented" id="platformFilter" role="group" aria-label="Platform">
+              <button class="active" data-platform="all">All platforms</button>
+              <button data-platform="facebook"><span data-icon="facebook"></span> Facebook</button>
+              <button data-platform="tiktok"><span data-icon="tiktok"></span> TikTok</button>
+            </div>
+            <label class="search">
+              <span data-icon="search"></span>
+              <input type="search" id="searchInput" placeholder="Search projects" aria-label="Search projects">
+            </label>
+          </div>
+        </div>
+
+        <p class="result-count" id="resultCount" aria-live="polite"></p>
+        <div class="grid" id="projectGrid"></div>
+        <div class="empty" id="emptyState" hidden>
+          <span data-icon="film"></span>
+          <p>No projects match these filters yet.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHANNELS -->
+    <section class="section" id="channels">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">Scene 03 — Where it's published</p>
+          <h2>Pages &amp; channels</h2>
+          <p class="section-sub">My productions appear across several Facebook pages and TikTok accounts — personal and official.</p>
+        </header>
+        <div class="channels" id="channelList"></div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section section-alt" id="about">
+      <div class="wrap about">
+        <div class="about-copy">
+          <p class="kicker">Scene 04 — About me</p>
+          <h2>Behind the camera</h2>
+          <div class="about-bio" id="aboutBio"></div>
+          <ul class="title-tags" id="aboutTitles"></ul>
+        </div>
+        <div class="about-services">
+          <h3>What I do</h3>
+          <ol class="services" id="servicesList"></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="wrap contact-inner">
+        <div class="contact-copy">
+          <p class="kicker">Final scene — Contact</p>
+          <h2 class="contact-title">Let's make something worth watching.</h2>
+          <p class="section-sub">Available for documentaries, interviews, event coverage, institutional media and social content.</p>
+          <ul class="contact-list" id="contactList"></ul>
+          <div class="socials" id="socialLinks"></div>
+        </div>
+        <aside class="qr-card">
+          <div class="qr-box" id="qrInline"></div>
+          <p class="qr-label">Scan to open this portfolio</p>
+          <p class="qr-url" id="qrUrl"></p>
+          <div class="qr-actions">
+            <button class="btn btn-small" data-qr-download="png"><span data-icon="download"></span> PNG</button>
+            <button class="btn btn-small" data-qr-download="svg"><span data-icon="download"></span> SVG</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="year"></span> <span data-bind="name">Mohamed Yasiin Dhagacade</span>. All videos remain on their original platforms and pages.</p>
+      <a href="#top" class="to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <div class="modal" id="qrModal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="qrModalTitle">
+      <button class="icon-btn modal-close" data-close aria-label="Close"><span data-icon="close"></span></button>
+      <h3 id="qrModalTitle">Scan to open on your phone</h3>
+      <div class="qr-box large" id="qrModalBox"></div>
+      <div class="qr-actions">
+        <button class="btn btn-small" data-qr-download="png"><span data-icon="download"></span> PNG</button>
+        <button class="btn btn-small" data-qr-download="svg"><span data-icon="download"></span> SVG</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/icons.js"></script>
+  <script src="js/qrcode.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>
