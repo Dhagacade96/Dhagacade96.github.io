@@ -255,6 +255,23 @@
       "is_sample": 0,
       "created_at": "2026-12-11 14:29:33",
       "updated_at": "2026-12-11 14:29:33"
+    },
+    {
+      "id": 16,
+      "title": "Admission Faculty of Social sceince",
+      "description": "",
+      "video_url": "https://www.facebook.com/share/v/1ALeAxNHTf/?mibextid=wwXIfr",
+      "platform": "facebook",
+      "page_id": 2,
+      "category_id": 1,
+      "thumbnail": "uploads/mxj33dlm-84c710146fc3.jpg",
+      "featured": 0,
+      "published": 1,
+      "published_on": "",
+      "sort": 0,
+      "is_sample": 0,
+      "created_at": "2026-12-11 14:31:31",
+      "updated_at": "2026-12-11 14:31:31"
     }
   ]
 }
