@@ -136,6 +136,23 @@
       "is_sample": 0,
       "created_at": "2026-12-11 13:12:18",
       "updated_at": "2026-12-11 13:12:41"
+    },
+    {
+      "id": 9,
+      "title": "Shahado Sinta Musharaxinta PSUSDA 2026-2027",
+      "description": "Shahaado siinta Xisbiyada u tartamaya madaxa ururka ardayda jaamacada PSU Wadajir Vs Hiigsi",
+      "video_url": "https://www.facebook.com/share/r/1cyg3HskGd/?mibextid=wwXIfr",
+      "platform": "facebook",
+      "page_id": 2,
+      "category_id": 6,
+      "thumbnail": "uploads/mxj0j8lv-2b64d3fcc3df.jpg",
+      "featured": 0,
+      "published": 1,
+      "published_on": "",
+      "sort": 0,
+      "is_sample": 0,
+      "created_at": "2026-12-11 13:19:53",
+      "updated_at": "2026-12-11 13:19:53"
     }
   ]
 }
