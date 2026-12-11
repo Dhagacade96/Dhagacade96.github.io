@@ -187,6 +187,23 @@
       "is_sample": 0,
       "created_at": "2026-12-11 13:42:37",
       "updated_at": "2026-12-11 13:42:37"
+    },
+    {
+      "id": 12,
+      "title": "Admition Post Graduate Program",
+      "description": "",
+      "video_url": "https://www.facebook.com/share/v/1c5ynC29NG/?mibextid=wwXIfr",
+      "platform": "facebook",
+      "page_id": null,
+      "category_id": 1,
+      "thumbnail": "",
+      "featured": 0,
+      "published": 1,
+      "published_on": "",
+      "sort": 0,
+      "is_sample": 0,
+      "created_at": "2026-12-11 13:47:22",
+      "updated_at": "2026-12-11 13:47:22"
     }
   ]
 }
