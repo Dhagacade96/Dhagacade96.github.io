@@ -153,6 +153,23 @@
       "is_sample": 0,
       "created_at": "2026-12-11 13:19:53",
       "updated_at": "2026-12-11 13:20:35"
+    },
+    {
+      "id": 10,
+      "title": "Diyaar Garowga Doorashada Ururka Ardayda Jaamacadda PSU",
+      "description": "Diyaar Garowga Doorashada Ururka Ardayda Jaamacadda PSU",
+      "video_url": "https://www.facebook.com/share/r/18o9QPzKik/?mibextid=wwXIfr",
+      "platform": "facebook",
+      "page_id": 2,
+      "category_id": 1,
+      "thumbnail": "uploads/mxj13v4g-1de019b9b9db.jpg",
+      "featured": 0,
+      "published": 1,
+      "published_on": "",
+      "sort": 2,
+      "is_sample": 0,
+      "created_at": "2026-12-11 13:36:52",
+      "updated_at": "2026-12-11 13:36:52"
     }
   ]
 }
