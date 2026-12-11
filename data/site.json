@@ -238,6 +238,23 @@
       "is_sample": 0,
       "created_at": "2026-12-11 14:19:53",
       "updated_at": "2026-12-11 14:19:53"
+    },
+    {
+      "id": 15,
+      "title": "Admission Faculty Sharia And Law",
+      "description": "",
+      "video_url": "https://www.facebook.com/share/r/1AL1KeoYZB/?mibextid=wwXIfr",
+      "platform": "facebook",
+      "page_id": 2,
+      "category_id": 6,
+      "thumbnail": "uploads/mxj30xxa-41b3c821b1a8.jpg",
+      "featured": 0,
+      "published": 1,
+      "published_on": "",
+      "sort": 0,
+      "is_sample": 0,
+      "created_at": "2026-12-11 14:29:33",
+      "updated_at": "2026-12-11 14:29:33"
     }
   ]
 }
