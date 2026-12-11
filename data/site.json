@@ -112,13 +112,13 @@
       "page_id": 2,
       "category_id": 2,
       "thumbnail": "uploads/mxa252y1-562ffb9715a8.jpg",
-      "featured": 0,
+      "featured": 1,
       "published": 1,
       "published_on": "",
       "sort": 0,
       "is_sample": 0,
       "created_at": "2026-12-05 06:54:51",
-      "updated_at": "2026-12-11 21:48:38"
+      "updated_at": "2026-12-11 21:48:55"
     },
     {
       "id": 8,
