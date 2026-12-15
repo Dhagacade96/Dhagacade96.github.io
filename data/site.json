@@ -25,8 +25,8 @@
     "site_url": "https://dhagacade96.github.io/",
     "portrait": "img/portrait.jpg",
     "socials": {
-      "facebook": "",
-      "tiktok": "",
+      "facebook": "https://www.facebook.com/Mohamed.Yasiin.Abdulaahi.Dhagacade",
+      "tiktok": "https://www.tiktok.com/@dhagacadeproduction",
       "instagram": "",
       "youtube": "",
       "linkedin": ""
@@ -81,7 +81,7 @@
       "id": 1,
       "name": "Mohamed Yasiin Dhagacade",
       "platform": "facebook",
-      "url": "",
+      "url": "https://www.facebook.com/Mohamed.Yasiin.Abdulaahi.Dhagacade",
       "owner_type": "personal",
       "sort": 0
     },
@@ -97,7 +97,7 @@
       "id": 3,
       "name": "Mohamed Yasiin (TikTok)",
       "platform": "tiktok",
-      "url": "",
+      "url": "https://www.tiktok.com/@dhagacadeproduction",
       "owner_type": "personal",
       "sort": 2
     }
