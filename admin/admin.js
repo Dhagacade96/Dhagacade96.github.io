@@ -515,7 +515,8 @@
     card: { w: 1050, h: 600, label: 'Business card — 3.5 × 2 in @ 300 dpi' },
     poster: { w: 2480, h: 3508, label: 'A4 poster — 300 dpi' },
   };
-  function qrTarget() { return state.data.settings.site_url || location.origin + location.pathname.replace(/admin\/.*$/, ''); }
+  function siteUrl() { return (state.data.settings.site_url || location.origin + location.pathname.replace(/admin\/.*$/, '')).replace(/#.*$/, ''); }
+  function qrTarget() { return siteUrl() + '#videos'; } // scanning goes straight to the videos
 
   function viewQR(v) {
     const target = qrTarget(), s = state.data.settings;
@@ -600,7 +601,7 @@
     const ctx = canvas.getContext('2d');
     const DISPLAY = '"Bebas Neue", Impact, sans-serif', BODY = 'Manrope, sans-serif', MONO = '"JetBrains Mono", monospace';
     const u = Math.min(W, H) / 100; // unit
-    const target = qrTarget(), short = target.replace(/^https?:\/\//, '').replace(/\/$/, '');
+    const target = qrTarget(), short = siteUrl().replace(/^https?:\/\//, '').replace(/\/$/, '');
     const titles = (s.titles || []).join('  ·  ');
     const portrait = fmtKey === 'card' ? null : await loadImg(src(s.portrait));
 
