@@ -180,13 +180,14 @@
   }
 
   /* ---------- QR ---------- */
-  function qrTarget(s) { return s.site_url || location.origin + location.pathname.replace(/index\.html$/, ''); }
+  function siteUrl(s) { return (s.site_url || location.origin + location.pathname.replace(/index\.html$/, '')).replace(/#.*$/, ''); }
+  function qrTarget(s) { return siteUrl(s) + '#videos'; } // scanning goes straight to the videos
   function renderQR(s) {
     const url = qrTarget(s);
     const svg = window.QR.toSVG(url, { ecc: 'Q', border: 2, dark: '#05070d' });
     $('#qrInline').innerHTML = svg;
     $('#qrModalBox').innerHTML = svg;
-    $('#qrUrl').textContent = url.replace(/^https?:\/\//, '').replace(/\/$/, '');
+    $('#qrUrl').textContent = siteUrl(s).replace(/^https?:\/\//, '').replace(/\/$/, '');
   }
   function download(blob, name) {
     const a = document.createElement('a');
@@ -247,6 +248,20 @@
     $('#year').textContent = new Date().getFullYear();
   }
 
+  // An address ending in #videos (the QR code) must land on that part of the page. The content is
+  // filled in after loading, which moves everything, so go there again until the page has settled
+  // or the visitor starts scrolling.
+  function landOnHash() {
+    const el = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+    if (!el) return;
+    let touched = false;
+    ['wheel', 'touchstart', 'pointerdown', 'keydown'].forEach((t) => addEventListener(t, () => { touched = true; }, { once: true, passive: true }));
+    const go = () => { if (!touched) el.scrollIntoView({ behavior: 'instant', block: 'start' }); };
+    go();
+    if (document.fonts) document.fonts.ready.then(go);
+    if (document.readyState !== 'complete') addEventListener('load', go, { once: true });
+  }
+
   /* ---------- boot ---------- */
   async function init() {
     paintIcons();
@@ -263,6 +278,7 @@
     renderContact(d.settings);
     renderQR(d.settings);
     paintIcons();
+    landOnHash();
     requestAnimationFrame(() => { $$('.hero .reveal').forEach((el) => el.classList.add('in')); observeReveals(); });
   }
 
