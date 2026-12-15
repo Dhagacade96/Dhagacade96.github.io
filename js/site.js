@@ -266,7 +266,7 @@
     requestAnimationFrame(() => { $$('.hero .reveal').forEach((el) => el.classList.add('in')); observeReveals(); });
   }
 
-  // Offline/demo content shown only when the server API isn't reachable (e.g. a static preview).
+  // Shown only when data/site.json cannot be loaded: the profile without any videos.
   function demoData() {
     const pages = [
       { id: 1, name: 'Mohamed Yasiin Dhagacade', platform: 'facebook', url: '', owner_type: 'personal' },
@@ -277,12 +277,6 @@
       ['documentaries', 'Documentaries'], ['university-productions', 'University Productions'], ['interviews', 'Interviews'],
       ['events-coverage', 'Events Coverage'], ['educational-videos', 'Educational Videos'], ['social-media-productions', 'Social Media Productions'],
     ].map(([slug, name], i) => ({ id: i + 1, slug, name }));
-    const mk = (id, title, description, platform, pid, cslug, featured) => {
-      const pg = pages.find((x) => x.id === pid), c = categories.find((x) => x.slug === cslug);
-      return { id, title, description, platform, video_url: platform === 'tiktok' ? 'https://www.tiktok.com/' : 'https://www.facebook.com/',
-        page_id: pid, page_name: pg.name, page_owner_type: pg.owner_type, category_id: c.id, category_slug: c.slug, category_name: c.name,
-        thumbnail: '', featured, is_sample: 1 };
-    };
     return {
       settings: {
         name: 'Mohamed Yasiin Dhagacade',
@@ -290,18 +284,11 @@
         tagline: 'I tell real stories through the lens — documentaries, university media and productions for the screens people watch every day.',
         bio: 'I am a videographer, video editor and documentary filmmaker based in Puntland, Somalia. I produce documentaries, interviews, event coverage and educational content, including official productions for Puntland State University.\n\nFrom planning and filming to editing, colour and sound, I handle the full production process and shape every piece for the platform where it will be watched — Facebook, TikTok and beyond.',
         services: ['Documentary production', 'Video editing & colour grading', 'Interviews & talking-head production', 'Event & ceremony coverage', 'University & institutional media', 'Short-form social media content'],
-        location: 'Garowe, Puntland, Somalia', email: 'you@example.com', phone: '', whatsapp: '', site_url: '',
-        portrait: 'img/portrait.jpg', socials: { facebook: 'https://www.facebook.com/', tiktok: 'https://www.tiktok.com/' },
+        location: 'Garowe, Puntland, Somalia', email: '', phone: '', whatsapp: '', site_url: '',
+        portrait: 'img/portrait.jpg', socials: {},
       },
       pages, categories,
-      projects: [
-        mk(1, 'Sample documentary — replace me', 'A long-form documentary. Open the admin dashboard to replace this with your real project and link.', 'facebook', 1, 'documentaries', 1),
-        mk(2, 'Sample PSU graduation coverage', 'Event coverage published on the official university page.', 'facebook', 2, 'events-coverage', 1),
-        mk(4, 'Sample TikTok short', 'A short-form vertical video made for TikTok.', 'tiktok', 3, 'social-media-productions', 1),
-        mk(3, 'Sample interview', 'An interview production. Replace with your own.', 'facebook', 2, 'interviews', 0),
-        mk(5, 'Sample university promo', 'An official university production.', 'facebook', 2, 'university-productions', 0),
-        mk(6, 'Sample explainer', 'An educational video.', 'tiktok', 3, 'educational-videos', 0),
-      ],
+      projects: [],
     };
   }
 
