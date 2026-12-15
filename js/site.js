@@ -58,18 +58,6 @@
     }, 2600);
   }
 
-  function startTimecode() {
-    const el = $('#timecode');
-    const t0 = performance.now();
-    const tick = () => {
-      const t = (performance.now() - t0) / 1000;
-      const f = Math.floor((t % 1) * 25), s = Math.floor(t) % 60, m = Math.floor(t / 60) % 60, h = Math.floor(t / 3600);
-      el.textContent = [h, m, s, f].map((n) => String(n).padStart(2, '0')).join(':');
-      requestAnimationFrame(tick);
-    };
-    tick();
-  }
-
   /* ---------- cards ---------- */
   function hashHue(n) { let x = Number(n) * 2654435761 % 4294967296; return x / 4294967296; }
   function thumbHtml(p, big) {
@@ -266,7 +254,6 @@
   async function init() {
     paintIcons();
     bind();
-    startTimecode();
     const d = await load();
     state.data = d;
     renderHero(d.settings, d);
@@ -295,7 +282,7 @@
     ].map(([slug, name], i) => ({ id: i + 1, slug, name }));
     return {
       settings: {
-        name: 'Mohamed Yasiin Dhagacade',
+        name: 'Dhagacade Production',
         titles: ['Videographer', 'Video Editor', 'Documentary Filmmaker', 'Video Production Specialist'],
         tagline: 'I tell real stories through the lens — documentaries, university media and productions for the screens people watch every day.',
         bio: 'I am a videographer, video editor and documentary filmmaker based in Puntland, Somalia. I produce documentaries, interviews, event coverage and educational content, including official productions for Puntland State University.\n\nFrom planning and filming to editing, colour and sound, I handle the full production process and shape every piece for the platform where it will be watched — Facebook, TikTok and beyond.',
