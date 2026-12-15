@@ -100,6 +100,14 @@
       "url": "https://www.tiktok.com/@dhagacadeproduction",
       "owner_type": "personal",
       "sort": 2
+    },
+    {
+      "id": 4,
+      "name": "Puntland State University (PSU)",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@explorepsu",
+      "owner_type": "official",
+      "sort": 3
     }
   ],
   "projects": [
@@ -177,7 +185,7 @@
       "description": "",
       "video_url": "https://www.tiktok.com/@explorepsu/video/7708703599483718933",
       "platform": "tiktok",
-      "page_id": 2,
+      "page_id": 4,
       "category_id": 2,
       "thumbnail": "uploads/mxj1chvo-4bedded3495c.jpg",
       "featured": 0,
@@ -228,7 +236,7 @@
       "description": "",
       "video_url": "https://www.tiktok.com/@explorepsu/video/7696939147243687188",
       "platform": "tiktok",
-      "page_id": 2,
+      "page_id": 4,
       "category_id": 2,
       "thumbnail": "uploads/entrance-exam.jpg",
       "featured": 0,
